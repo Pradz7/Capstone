@@ -1,0 +1,17 @@
+# Labels are added automatically from the files a pull request changes.
+# Adjust the folder names once the project structure is decided.
+docs:
+  - changed-files:
+      - any-glob-to-any-file: ['docs/**', '**/*.md']
+
+frontend:
+  - changed-files:
+      - any-glob-to-any-file: ['frontend/**', 'client/**', 'web/**', 'app/**']
+
+backend:
+  - changed-files:
+      - any-glob-to-any-file: ['backend/**', 'server/**', 'api/**']
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**']
