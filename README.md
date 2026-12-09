@@ -5,8 +5,8 @@
 ## Tim
 
 - Pradnya: Project Manager
-- (Anggota 2)
-- (Anggota 3)
+- Clarizza Revalentina Setiawan
+- Anjelin Ligiana Nainggolan
 
 ## Cara kerja tim
 
