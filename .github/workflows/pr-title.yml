@@ -1,0 +1,25 @@
+name: PR title
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  check-title:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the pull request title
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          pattern='^(feat|fix|docs|chore|refactor|test|ci|style|perf)(\([a-z0-9._/-]+\))?: .+'
+          if [[ ! "$TITLE" =~ $pattern ]]; then
+            echo "Title: $TITLE"
+            echo "The title must look like 'feat: add login page' or 'fix(api): handle empty input'."
+            echo "Allowed types: feat, fix, docs, chore, refactor, test, ci, style, perf."
+            exit 1
+          fi
+          echo "Title is OK: $TITLE"
