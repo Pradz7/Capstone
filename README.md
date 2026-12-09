@@ -4,7 +4,7 @@
 
 ## Team
 
-- Pradnya: Project Manager (PM)
+- Made MasPradnya Prabawa: Project Manager (PM)
 - Clarizza Revalentina Setiawan
 - Anjelin Ligiana Nainggolan
 
